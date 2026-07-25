@@ -124,10 +124,10 @@
 
 - 🧑 **Họ tên:** Võ Duy Bình (Nickname: coDY)
 - 🎂 **Ngày sinh:** 02/07/2005 (19 tuổi)
-- 💼 **Vai trò:** Senior Full Stack Developer & AI Specialist
+- 💼 **Vai trò ước mơ:** Senior Full Stack Developer & AI Specialist
 - 📍 **Địa điểm:** Thành phố Hồ Chí Minh, Việt Nam 🇻🇳
 - 🎓 **Học vấn:** Sinh viên Đại học Hoa Sen
-- 🗣️ **Ngôn ngữ:** Tiếng Việt (Bản ngữ), English (IELTS 6.0), 中文 (HSK 3), 日本語 (JLPT N5), 한국어 (TOPIK 1)
+- 🗣️ **Ngôn ngữ:** Tiếng Việt (Bản ngữ), English (IELTS 6.0),
 - 💻 **Ngôn ngữ lập trình:** JavaScript, TypeScript, Python, Java, C++, Go
 - 📚 **Đang học thêm:** Advanced AI/ML, Cloud Architecture, Web3, Luật Kinh doanh
 
