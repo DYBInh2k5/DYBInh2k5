@@ -1,0 +1,33 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="footerWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.35" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="1200" height="120" rx="16" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="120" fill="url(#footerBg)" />
+    <path d="M0,45 C300,85 600,15 900,55 C1050,75 1140,45 1200,40 L1200,120 L0,120 Z" fill="url(#footerWave)">
+      <animate attributeName="d"
+        values="M0,45 C300,85 600,15 900,55 C1050,75 1140,45 1200,40 L1200,120 L0,120 Z;
+                M0,55 C300,20 600,85 900,40 C1050,25 1140,60 1200,50 L1200,120 L0,120 Z;
+                M0,45 C300,85 600,15 900,55 C1050,75 1140,45 1200,40 L1200,120 L0,120 Z"
+        dur="8s" repeatCount="indefinite" />
+    </path>
+    <text x="600" y="54" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+      "Code is poetry written in logic." — Võ Duy Bình (coDY)
+    </text>
+    <text x="600" y="84" text-anchor="middle" fill="#94A3B8" font-family="Consolas, Fira Code, monospace" font-size="13">
+      © 2026 DYBInh2k5 • Built with ❤️, ☕ &amp; TypeScript / AI
+    </text>
+  </g>
+</svg>

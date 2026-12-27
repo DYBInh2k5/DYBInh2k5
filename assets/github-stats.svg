@@ -1,0 +1,115 @@
+<svg width="1000" height="250" viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="barTS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3178C6" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="barJS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FACC15" />
+    </linearGradient>
+    <linearGradient id="barPY" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="barHTML" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#FB923C" />
+    </linearGradient>
+    <linearGradient id="barJava" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="1" y="1" width="998" height="248" rx="14" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="1.5" stroke-opacity="0.7" />
+
+  <!-- Divider between Left & Right -->
+  <line x1="470" y1="24" x2="470" y2="226" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- LEFT PANEL: GitHub Overview -->
+  <text x="32" y="42" fill="#818CF8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+    ⚡ DYBInh2k5's GitHub Overview
+  </text>
+
+  <!-- Stat Rows -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14">
+    <!-- Repositories -->
+    <rect x="32" y="62" width="406" height="34" rx="8" fill="#1E293B" fill-opacity="0.55" />
+    <text x="48" y="84" fill="#CBD5E1" font-weight="600">📦 Total Repositories (456 Public / 23 Private)</text>
+    <text x="422" y="84" text-anchor="end" fill="#38BDF8" font-weight="700">479</text>
+
+    <!-- Stars -->
+    <rect x="32" y="104" width="406" height="34" rx="8" fill="#1E293B" fill-opacity="0.55" />
+    <text x="48" y="126" fill="#CBD5E1" font-weight="600">⭐ Total Stars Earned</text>
+    <text x="422" y="126" text-anchor="end" fill="#FACC15" font-weight="700">205</text>
+
+    <!-- Forks -->
+    <rect x="32" y="146" width="406" height="34" rx="8" fill="#1E293B" fill-opacity="0.55" />
+    <text x="48" y="168" fill="#CBD5E1" font-weight="600">🔱 Total Forks</text>
+    <text x="422" y="168" text-anchor="end" fill="#C084FC" font-weight="700">22</text>
+
+    <!-- Followers -->
+    <rect x="32" y="188" width="406" height="34" rx="8" fill="#1E293B" fill-opacity="0.55" />
+    <text x="48" y="210" fill="#CBD5E1" font-weight="600">👥 Followers &amp; Following</text>
+    <text x="422" y="210" text-anchor="end" fill="#34D399" font-weight="700">18 / 9</text>
+  </g>
+
+  <!-- RIGHT PANEL: Top Languages -->
+  <text x="502" y="42" fill="#38BDF8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+    💻 Top Languages (by Repositories)
+  </text>
+
+  <!-- Language Bars (max bar width = 460) -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13">
+    <!-- TypeScript: 83 (29.2%) -->
+    <text x="502" y="74" fill="#E2E8F0" font-weight="600">TypeScript</text>
+    <text x="964" y="74" text-anchor="end" fill="#94A3B8">83 repos (29.2%)</text>
+    <rect x="502" y="80" width="462" height="8" rx="4" fill="#1E293B" />
+    <rect x="502" y="80" width="135" height="8" rx="4" fill="url(#barTS)">
+      <animate attributeName="width" from="0" to="135" dur="1.1s" fill="freeze" />
+    </rect>
+
+    <!-- JavaScript: 77 (27.1%) -->
+    <text x="502" y="108" fill="#E2E8F0" font-weight="600">JavaScript</text>
+    <text x="964" y="108" text-anchor="end" fill="#94A3B8">77 repos (27.1%)</text>
+    <rect x="502" y="114" width="462" height="8" rx="4" fill="#1E293B" />
+    <rect x="502" y="114" width="125" height="8" rx="4" fill="url(#barJS)">
+      <animate attributeName="width" from="0" to="125" dur="1.2s" fill="freeze" />
+    </rect>
+
+    <!-- Python: 67 (23.6%) -->
+    <text x="502" y="142" fill="#E2E8F0" font-weight="600">Python</text>
+    <text x="964" y="142" text-anchor="end" fill="#94A3B8">67 repos (23.6%)</text>
+    <rect x="502" y="148" width="462" height="8" rx="4" fill="#1E293B" />
+    <rect x="502" y="148" width="109" height="8" rx="4" fill="url(#barPY)">
+      <animate attributeName="width" from="0" to="109" dur="1.3s" fill="freeze" />
+    </rect>
+
+    <!-- HTML: 43 (15.1%) -->
+    <text x="502" y="176" fill="#E2E8F0" font-weight="600">HTML</text>
+    <text x="964" y="176" text-anchor="end" fill="#94A3B8">43 repos (15.1%)</text>
+    <rect x="502" y="182" width="462" height="8" rx="4" fill="#1E293B" />
+    <rect x="502" y="182" width="70" height="8" rx="4" fill="url(#barHTML)">
+      <animate attributeName="width" from="0" to="70" dur="1.4s" fill="freeze" />
+    </rect>
+
+    <!-- Java: 14 (4.9%) -->
+    <text x="502" y="210" fill="#E2E8F0" font-weight="600">Java &amp; Others</text>
+    <text x="964" y="210" text-anchor="end" fill="#94A3B8">14+ repos (4.9%)</text>
+    <rect x="502" y="216" width="462" height="8" rx="4" fill="#1E293B" />
+    <rect x="502" y="216" width="28" height="8" rx="4" fill="url(#barJava)">
+      <animate attributeName="width" from="0" to="28" dur="1.5s" fill="freeze" />
+    </rect>
+  </g>
+</svg>
