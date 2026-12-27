@@ -54,23 +54,15 @@
 
 ## 👨‍💻 Về Tôi (About Me)
 
-```ts
-const cody = {
-  fullName: "Võ Duy Bình",
-  nickname: "coDY",
-  location: "Quận 7, TP. Hồ Chí Minh, Vietnam 🇻🇳",
-  education: "Hoa Sen University — Software Engineering (10/2023 – 03/2027, GPA 3.2/4.0)",
-  roles: [
-    "IT Project Manager / Business Analyst / Product Owner",
-    "Full-Stack & Flutter Developer",
-    "AI & Workflow Automation Builder (n8n, RAG, LLM)"
-  ],
-  english: "IELTS 6.0 (Technical Docs, Business Email & Meetings)",
-  portfolio: "https://www.voduybinh272005.me/",
-  cvPortal: "https://dybinh2k5.github.io/CV-IT-/",
-  availability: "Open to Full-time / Hybrid / Remote (VN & International)"
-};
-```
+<div align="center">
+  <img width="98%" src="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/main/assets/terminal-bio.svg" alt="cody@dybinh2k5 Terminal Bio" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="98%" src="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/main/assets/pillars.svg" alt="4 Core Pillars" />
+</div>
 
 <table>
 <tr>
@@ -377,7 +369,7 @@ const cody = {
 
 <img width="100%" src="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/main/assets/divider.svg" alt="divider" />
 
-## 📊 GitHub Analytics & Hoạt Động
+## 📊 GitHub Analytics & Hoạt Động 3D
 
 <div align="center">
   <img width="98%" src="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/main/assets/github-stats.svg" alt="DYBInh2k5 GitHub Overview & Top Languages" />
@@ -388,6 +380,24 @@ const cody = {
 <div align="center">
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=DYBInh2k5&theme=tokyonight&hide_border=true&background=0D1117&stroke=6366F1&ring=38BDF8&fire=F59E0B&currStreakLabel=C9D1D9" alt="GitHub Streak" />
   <img width="49%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Dev Quote" />
+</div>
+
+<br />
+
+<!-- 3D Isometric Contribution Skyline -->
+<div align="center">
+  <img width="98%" src="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Skyline" />
+</div>
+
+<br />
+
+<!-- Animated Contribution Snake (Auto Dark/Light Mode) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 <img width="100%" src="https://raw.githubusercontent.com/DYBInh2k5/DYBInh2k5/main/assets/divider.svg" alt="divider" />
